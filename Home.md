@@ -23,7 +23,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 *#* | Project                                           | # of team members 
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird]]                                | 0
-
+2 | [[My Cool Project]]  | 1
 
 
 
