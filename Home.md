@@ -24,6 +24,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird]]                                | 0
 2 | [[My Cool Project]]  | 2
+3   | [[Live Like a Local]] | 1
 
 
 
