@@ -1,6 +1,6 @@
 # Valeria Board Game
 ## Overview
-Valeria is a game based around building a kingdom full of citizens, who generate income based on die rolls, slay monsters, and build magical domains. The player who gains the most victory points wins the game.
+Valeria is a game based around building a kingdom full of citizens, who generate income based on die rolls, slay monsters, and build magical domains. The player who gains the most victory points wins the game. Official game rules can be found [here](https://www.ultraboardgames.com/valeria-card-kingdoms/game-rules.php)
 ## Project Objective 
 Create a phone application to play the board game Valeria.
 ### Method
