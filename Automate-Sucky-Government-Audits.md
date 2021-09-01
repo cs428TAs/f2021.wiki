@@ -25,6 +25,7 @@ Using VBA we created a super ghetto MVP, but that is not sustainable. However, w
 * I'm happy to teach you any of this tech b/c I'm experienced in it
 * Join a startup if you eventually want to
 * My friend and I are well-networked and **_I can help you get an internship_** with PayPal, Fidelity Investments, and Adobe
+* I've also started a successful freelance firm and I'd be happy to tech you what I know
 
 # Interested
 * Jacob West (project lead)
