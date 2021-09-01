@@ -24,6 +24,6 @@ Using VBA we created a super ghetto MVP, but that is not sustainable. However, w
 * Make your resume really stick out with quantifiable deliverables. We're building something that REAL companies will use to generate REAL audits and save millions of dollars annually.
 * I'm happy to teach you any of this tech b/c I'm experienced in it
 * Join a startup if you eventually want to
-* My friend and I are well-networked and **I can help you get an internship** with PayPal, Fidelity Investments, and Adobe
+* My friend and I are well-networked and ### _**I can help you get an internship**_ with PayPal, Fidelity Investments, and Adobe
 
 # Interested
