@@ -27,3 +27,4 @@ Using VBA we created a super ghetto MVP, but that is not sustainable. However, w
 * My friend and I are well-networked and **_I can help you get an internship_** with PayPal, Fidelity Investments, and Adobe
 
 # Interested
+* Jacob West (project lead)
