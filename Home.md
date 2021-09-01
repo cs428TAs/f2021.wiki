@@ -29,7 +29,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 5   | [[GameBoy Emulator]]                              | 2
 6   | [[SSH Client]]                                    | 1
 7   | [[Online IDE]]                                    | 1
-8   | [[Automate Sucky Government Audits]]              | 1 
+8   | [[Automate Sucky Government Audits :)]]           | 1 
 
 
 
