@@ -28,6 +28,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 4   | [[Valeria Board Game]]                            | 1
 5   | [[GameBoy Emulator]]                              | 1
 6   | [[SSH Client]]                                    | 1
+7   | [[Online IDE]]                                    | 1
 
 
 
