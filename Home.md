@@ -22,11 +22,12 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 
 *#* | Project                                           | # of team members 
 ----|---------------------------------------------------|----------------------------
-1   | [[Frasgird]]                                | 0
-2 | [[My Cool Project]]  | 2
-3   | [[Live Like a Local]] | 1
-4 | [[Valeria]] | 1
-5   | [[GameBoy Emulator]] | 1
+1   | [[Frasgird]]                                      | 0
+2   | [[My Cool Project]]                               | 2
+3   | [[Live Like a Local]]                             | 1
+4   | [[Valeria]]                                       | 1
+5   | [[GameBoy Emulator]]                              | 1
+6   | [[SSH Client]]                                    | 1
 
 
 
