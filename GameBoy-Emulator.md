@@ -5,6 +5,7 @@ We would have to emulate the GameBoy's CPU, memory (MMU) and graphics (PPU). Aud
 
 ## Features
 * Play GameBoy ROMs with keyboard input
+* [Optional] Pause/Unpause, save states
 * [Optional] Implement audio
 * [Optional] Port the emulator to various environments: web, native desktop, etc
 
