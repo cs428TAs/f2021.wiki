@@ -2,9 +2,9 @@
 Homeowners, landlords, and small businesses need their driveways shoveled in the winter and their lawns cared for in the summer. Amateur snow shovelers and lawn mowers need money! This app is the crowdsourcing hub for connecting everyday people looking to make an extra buck with the people who are willing to pay them. Think Uber but for yards.
 
 ## Technologies
-Frontend: Mobile app with React Native and/or web app with React
-Backend: Possibly NodeJS w/ MongoDB or some relational database for DB
-**note:** nothing is set in stone
+* Frontend: Mobile app with React Native and/or web app with React
+* Backend: Possibly NodeJS w/ MongoDB or some relational database for DB
+* **note:** nothing is set in stone
 
 ## Possible features/ideas
 * People can register to do lawn care or snow shoveling or both
