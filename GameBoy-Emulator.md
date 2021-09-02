@@ -21,3 +21,4 @@ We would have to emulate the GameBoy's CPU, memory (MMU) and graphics (PPU). Aud
 * Jared Huch
 * Ian Kirkham
 * Taylor Shiozawa
+* Daniel Buchanan
