@@ -34,6 +34,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 10  | [[Music Stream Mixer ]]                           | 2
 11 | [[Desktop Audio Player]]                           | 1
 12 | [[Build a working chess game]] | 1
+13 | [[Personal Soccer Training]]                       | 0
 
 
 
