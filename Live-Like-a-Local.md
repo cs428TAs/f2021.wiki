@@ -22,6 +22,7 @@ Basically like all trails but for ANYTHING -- food, nice views, dates, activitie
 
 
 Interested:
-Megan Thornton
-Daniel Buchanan
-Brayden Wood
+Megan Thornton,
+Daniel Buchanan,
+Brayden Wood,
+Sarah Benson
