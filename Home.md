@@ -32,6 +32,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 8   | [[Automate Sucky Government Audits :)]]           | 2 
 9 | [[Snow shoveling crowd sourcing]] | 2
 10  | [[Music Stream Mixer ]]                           | 2
+11 | [[Desktop Audio Player]]                           | 1
 
 
 
