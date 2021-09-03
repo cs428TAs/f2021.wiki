@@ -15,6 +15,6 @@ Homeowners, landlords, and small businesses need their driveways shoveled in the
 * Take care of payment in-app
 
 ## Interested
-Brayden Wood
-Tyler Karren
+* Brayden Wood
+* Tyler Karren
 
