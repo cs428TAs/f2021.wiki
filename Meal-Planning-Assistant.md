@@ -12,9 +12,8 @@ The Meal Planning Assistant aims to automate the process and the allow for tweak
 - A randomizer can be used to plan recipes for the week with certain constraints (eg. It's summertime and hot, so all recipes must be "Ovenless" or we're having our Vegan friend over on Tuesday for dinner, so Dinner on Tuesday needs to be "Vegan")
 
 # Technologies
-
+Flexible, but I think using Kotlin (or Java) for the API and a MYSQL DB would be good.
+_Note: I think Mongo would be better for the DB, but I've never used it before. If someone else knows how to use Mongo, then that sounds great.
 # Interested
 
 * Chris West
-Flexible, but I think using Kotlin (or Java) for the API and a MYSQL DB would be good.
-_Note: I think Mongo would be better for the DB, but I've never used it before. If someone else knows how to use Mongo, then that sounds great.
