@@ -25,4 +25,5 @@ Interested:
 Megan Thornton,
 Daniel Buchanan,
 Brayden Wood,
-Sarah Benson
+Sarah Benson,
+Chris West
