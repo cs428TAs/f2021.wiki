@@ -30,7 +30,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 6   | [[SSH Client]]                                    | 1
 7   | [[Online IDE]]                                    | 1
 8   | [[Automate Sucky Government Audits :)]]           | 2 
-9 | [[Snow shoveling crowd sourcing]] | 3
+9 | [[Snow shoveling crowd sourcing]] | 4
 10  | [[Music Stream Mixer ]]                           | 2
 11 | [[Desktop Audio Player]]                           | 1
 12 | [[Build a working chess game]] | 1
