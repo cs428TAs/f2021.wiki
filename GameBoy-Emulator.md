@@ -24,3 +24,4 @@ We would have to emulate the GameBoy's CPU, memory (MMU) and graphics (PPU). Aud
 * Taylor Shiozawa
 * Daniel Buchanan
 * Caleb Gregory
+* Gage Meservy
