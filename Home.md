@@ -20,7 +20,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 
 ## Final Projects
 
-*#* | Project                                           | # of team members 
+*#* | Project                                           | # of votes
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird]]                                      | 0
 2   | [[My Cool Project]]                               | 2
