@@ -19,3 +19,4 @@ Also Open to doing a mobile version
 ## Interested
 * Tyler Karren
 * Daniel Buchanan
+* Gage Meservy
