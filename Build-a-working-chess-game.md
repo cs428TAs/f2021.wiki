@@ -11,6 +11,6 @@ Color/design selection for board and pieces
 AI opponent for 1player chess
 
 # Interested
-Taylor Shiozawa
-Andrew Bowden
-Gage Meservy
+* Taylor Shiozawa
+* Andrew Bowden
+* Gage Meservy
