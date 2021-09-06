@@ -25,15 +25,15 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 1   | [[Frasgird]]                                      | 0
 2   | [[My Cool Project]]                               | 2
 3   | [[Live Like a Local]]                             | 5
-4   | [[Valeria Board Game]]                            | 2
-5   | [[GameBoy Emulator]]                              | 5
+4   | [[Valeria Board Game]]                            | 3
+5   | [[GameBoy Emulator]]                              | 6
 6   | [[SSH Client]]                                    | 1
 7   | [[Online IDE]]                                    | 1
 8   | [[Automate Sucky Government Audits :)]]           | 3 
 9 | [[Snow shoveling crowd sourcing]] | 5
-10  | [[Music Stream Mixer ]]                           | 2
+10  | [[Music Stream Mixer ]]                           | 3
 11 | [[Desktop Audio Player]]                           | 1
-12 | [[Build a working chess game]] | 2
+12 | [[Build a working chess game]] | 3
 13 | [[Personal Soccer Training]]                       | 0
 14 | [[Meal Planning Assistant]] | 1
 15 | [[Realistic Class Reviews]] | 2
