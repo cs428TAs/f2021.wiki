@@ -26,17 +26,17 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 2   | [[My Cool Project]]                               | 2
 3   | [[Live Like a Local]]                             | 5
 4   | [[Valeria Board Game]]                            | 3
-5   | [[GameBoy Emulator]]                              | 6
+5   | [[GameBoy Emulator]]                              | 7
 6   | [[SSH Client]]                                    | 1
 7   | [[Online IDE]]                                    | 1
 8   | [[Automate Sucky Government Audits :)]]           | 3 
 9 | [[Snow shoveling crowd sourcing]] | 5
 10  | [[Music Stream Mixer ]]                           | 3
 11 | [[Desktop Audio Player]]                           | 1
-12 | [[Build a working chess game]] | 3
+12 | [[Build a working chess game]] | 4
 13 | [[Personal Soccer Training]]                       | 0
-14 | [[Meal Planning Assistant]] | 2
-15 | [[Realistic Class Reviews]] | 2
+14 | [[Meal Planning Assistant]] | 3
+15 | [[Realistic Class Reviews]] | 3
 16 | [[Podcasting Website]] | 1
 
 
