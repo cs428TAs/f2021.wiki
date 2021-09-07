@@ -6,6 +6,7 @@ Create a phone application to play the board game Valeria.
 ### Method
 The current planned method to build the app is using react native. This is a javascript framework that would allow the app to be developed for IOS and Android simultaneously.
 ## Interested
+* Jared Jacob
 * Jacob West
 * Gage Meservy
 * Antonius Tolman
