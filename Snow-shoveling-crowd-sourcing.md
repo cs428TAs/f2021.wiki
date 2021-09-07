@@ -20,3 +20,4 @@ Homeowners, landlords, and small businesses need their driveways shoveled in the
 * Taylor Shiozawa
 * Jacob West
 * Ian Kirkham
+* Corey Devenport
