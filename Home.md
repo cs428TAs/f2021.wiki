@@ -35,7 +35,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 11 | [[Desktop Audio Player]]                           | 1
 12 | [[Build a working chess game]] | 4
 13 | [[Personal Soccer Training]]                       | 0
-14 | [[Meal Planning Assistant]] | 3
+14 | [[Meal Planning Assistant]] | 4
 15 | [[Realistic Class Reviews]] | 3
 16 | [[Podcasting Website]] | 1
 
