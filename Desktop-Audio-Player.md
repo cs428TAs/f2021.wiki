@@ -19,3 +19,4 @@ A desktop GUI to play audio files with playback controls.
 
 ## Interested
 * Daniel Buchanan
+* Braden Borough
