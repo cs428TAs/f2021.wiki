@@ -32,7 +32,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 8   | [[Automate Sucky Government Audits :)]]           | 5 
 9 | [[Snow shoveling crowd sourcing]] | 6
 10  | [[Music Stream Mixer ]]                           | 3
-11 | [[Desktop Audio Player]]                           | 1
+11 | [[Desktop Audio Player]]                           | 2
 12 | [[Build a working chess game]] | 5
 13 | [[Personal Soccer Training]]                       | 0
 14 | [[Meal Planning Assistant]] | 4
