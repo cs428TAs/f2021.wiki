@@ -17,3 +17,4 @@ _Note: I think Mongo would be better for the DB, but I've never used it before. 
 # Interested
 
 * Chris West
+* Jacob West (If I do this project, I would LOVE to expand it to planning Breakfast, Lunch, and Dinner by daily macronutrient goals for both losing/gaining weight). I have a huge need for this in my personal life right now.
