@@ -7,3 +7,6 @@ For those who haven't played Ultimate Werewolf before: It's a game like Mafia.  
 A computer could easily replace the narrator by simply having a time limit for each day/night (like Jackbox games) and having each player vote on their phones.  Additional roles in the game such as Seer, Bodyguard, and the Tanner can be added to make things more interesting if time allows.
 
 Proposed languages: PHP and Javascript
+
+Interested:
+* Curtis Larsen
