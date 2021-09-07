@@ -8,3 +8,4 @@ The current planned method to build the app is using react native. This is a jav
 ## Interested
 * Jacob West
 * Gage Meservy
+* Antonius Tolman
