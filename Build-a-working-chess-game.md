@@ -14,3 +14,4 @@ AI opponent for 1player chess
 * Taylor Shiozawa
 * Andrew Bowden
 * Gage Meservy
+* Stephanie Ashby
