@@ -15,3 +15,4 @@ AI opponent for 1player chess
 * Andrew Bowden
 * Gage Meservy
 * Stephanie Ashby
+* Curtis Larsen
