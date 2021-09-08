@@ -16,3 +16,4 @@ AI opponent for 1player chess
 * Gage Meservy
 * Stephanie Ashby
 * Curtis Larsen
+* Chris Dutson
