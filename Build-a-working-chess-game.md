@@ -17,3 +17,4 @@ AI opponent for 1player chess
 * Stephanie Ashby
 * Curtis Larsen
 * Chris Dutson
+* Tyla Merrill
