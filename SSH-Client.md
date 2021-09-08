@@ -18,3 +18,4 @@ An SSH Client for Android, written in Java.
 
 ## Interested
 * Jared Huch
+* maybe - Megan Thornton -- how would this differ from PuTTY?
