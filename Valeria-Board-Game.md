@@ -13,3 +13,4 @@ The current planned method to build the app is using react native. This is a jav
 * Braden Borough
 * Connor Miller
 * Carter Wonnacott
+* Tyla Merrill
