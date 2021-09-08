@@ -27,15 +27,15 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 3   | [[Live Like a Local]]                             | 5
 4   | [[Valeria Board Game]]                            | 8
 5   | [[GameBoy Emulator]]                              | 10
-6   | [[SSH Client]]                                    | 1
-7   | [[Online IDE]]                                    | 2
+6   | [[SSH Client]]                                    | 2
+7   | [[Online IDE]]                                    | 3
 8   | [[Automate Sucky Government Audits :)]]           | 6 
 9 | [[Snow shoveling crowd sourcing]] | 7
 10  | [[Music Stream Mixer ]]                           | 3
 11 | [[Desktop Audio Player]]                           | 2
 12 | [[Build a working chess game]] | 7
 13 | [[Personal Soccer Training]]                       | 1
-14 | [[Meal Planning Assistant]] | 7
+14 | [[Meal Planning Assistant]] | 8
 15 | [[Realistic Class Reviews]] | 4
 16 | [[Podcasting Website]] | 2
 17 | [[Web-Based App for Ultimate Werewolf]] | 6
