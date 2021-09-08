@@ -23,3 +23,4 @@ _Note: I think Mongo would be better for the DB, but I've never used it before. 
 * Brayden Wood
 * Corey Devenport
 * Tyla Merrill
+* Megan Thornton
