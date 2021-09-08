@@ -26,7 +26,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 2   | [[My Cool Project]]                               | 2
 3   | [[Live Like a Local]]                             | 5
 4   | [[Valeria Board Game]]                            | 6
-5   | [[GameBoy Emulator]]                              | 8
+5   | [[GameBoy Emulator]]                              | 9
 6   | [[SSH Client]]                                    | 1
 7   | [[Online IDE]]                                    | 2
 8   | [[Automate Sucky Government Audits :)]]           | 5 
