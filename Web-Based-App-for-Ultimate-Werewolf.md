@@ -12,3 +12,4 @@ Interested:
 * Curtis Larsen
 * Braden Borough
 * Connor Miller
+* Kai Weight
