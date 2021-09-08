@@ -18,3 +18,4 @@ AI opponent for 1player chess
 * Curtis Larsen
 * Chris Dutson
 * Tyla Merrill
+* Caleb Sly
