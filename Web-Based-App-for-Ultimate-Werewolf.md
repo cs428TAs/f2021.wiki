@@ -11,3 +11,4 @@ Proposed languages: PHP and Javascript
 Interested:
 * Curtis Larsen
 * Braden Borough
+* Connor Miller
