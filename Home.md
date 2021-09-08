@@ -25,7 +25,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 1   | [[Frasgird]]                                      | 0
 2   | [[My Cool Project]]                               | 2
 3   | [[Live Like a Local]]                             | 5
-4   | [[Valeria Board Game]]                            | 5
+4   | [[Valeria Board Game]]                            | 6
 5   | [[GameBoy Emulator]]                              | 8
 6   | [[SSH Client]]                                    | 1
 7   | [[Online IDE]]                                    | 2
@@ -38,7 +38,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 14 | [[Meal Planning Assistant]] | 5
 15 | [[Realistic Class Reviews]] | 4
 16 | [[Podcasting Website]] | 2
-17 | [[Web-Based App for Ultimate Werewolf]] | 2
+17 | [[Web-Based App for Ultimate Werewolf]] | 3
 
 
 
