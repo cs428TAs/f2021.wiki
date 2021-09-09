@@ -29,3 +29,4 @@ We would have to emulate the GameBoy's CPU, memory (MMU) and graphics (PPU). Aud
 * Antonius Tolman
 * Carter Wonnacott
 * Tyla Merrill
+* Andrew Bowden
