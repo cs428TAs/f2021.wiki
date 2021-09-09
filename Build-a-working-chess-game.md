@@ -19,3 +19,4 @@ AI opponent for 1player chess
 * Chris Dutson
 * Tyla Merrill
 * Caleb Sly
+* Melissa Robertson
