@@ -26,4 +26,5 @@ Megan Thornton,
 Daniel Buchanan,
 Brayden Wood,
 Sarah Benson,
-Chris West
+Chris West,
+Shaylee Kartchner
