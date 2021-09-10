@@ -18,3 +18,4 @@ Interested:
 * Caleb Sly
 * Andrew Bowden
 * Melissa Robertson
+* Shaylee Kartchner
