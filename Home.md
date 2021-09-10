@@ -28,7 +28,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 4   | [[Valeria Board Game]]                            | 10
 5   | [[GameBoy Emulator]]                              | 11
 6   | [[SSH Client]]                                    | 2
-7   | [[Online IDE]]                                    | 3
+7   | [[Online IDE]]                                    | 4
 8   | [[Automate Sucky Government Audits :)]]           | 6 
 9 | [[Snow shoveling crowd sourcing]] | 7
 10  | [[Music Stream Mixer ]]                           | 3
