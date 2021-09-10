@@ -1,4 +1,4 @@
-# Windows Ceph Integration
+# Ceph Windows Integration
 ## Problem Description
 Ceph Is a filesystem created to efficiently manage redundant storage. Ceph native only communicates well with linux machines There is not easy way to connect windows clients to the ceph storage in a distributed system that hosts MACOs, linux and windows.
 ## Project Description.
