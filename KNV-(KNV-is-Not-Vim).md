@@ -14,6 +14,7 @@ KNV will be a lightweight text editor with the simplicity of `nano` and the eleg
 - an open source linter for syntax checking 
 - syntax highlighting
 - support for multithreading the editing of large files 
+- intuitive keyboard shortcuts will a gentle learning curve
 
 The interface would be: 
 - a TUI (terminal user interface) developed in either `urwid` or just plain old `ncurses`. 
