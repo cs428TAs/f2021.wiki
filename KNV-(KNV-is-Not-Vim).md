@@ -24,3 +24,4 @@ The development language would be:
 The who
 -------
 * Chris Kitras
+* Jared Huch
