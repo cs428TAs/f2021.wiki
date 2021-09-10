@@ -20,3 +20,4 @@ Also Open to doing a mobile version
 * Tyler Karren
 * Daniel Buchanan
 * Gage Meservy
+* Chris Kitras
