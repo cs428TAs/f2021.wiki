@@ -25,3 +25,4 @@ The who
 -------
 * Chris Kitras
 * Jared Huch
+* Stephanie Ashby
