@@ -40,6 +40,6 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 16 | [[Podcasting Website]] | 2
 17 | [[Web-Based App for Ultimate Werewolf]] | 9
 18 | [[Ceph Windows Integration]] | 1
-19 | [[KNV (KNV is Not Vim)]] | 1
+19 | [[KNV (KNV is Not Vim)]] | 2
 
 
