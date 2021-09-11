@@ -38,7 +38,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 14 | [[Meal Planning Assistant]] | 8
 15 | [[Realistic Class Reviews]] | 4
 16 | [[Podcasting Website]] | 2
-17 | [[Web-Based App for Ultimate Werewolf]] | 9
+17 | [[Web-Based App for Ultimate Werewolf]] | 11
 18 | [[Ceph Windows Integration]] | 1
 19 | [[KNV (KNV is Not Vim)]] | 3
 
