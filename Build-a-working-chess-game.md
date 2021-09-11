@@ -20,3 +20,4 @@ AI opponent for 1player chess
 * Tyla Merrill
 * Caleb Sly
 * Melissa Robertson
+* Chris West
