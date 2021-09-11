@@ -33,9 +33,9 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 9 | [[Snow shoveling crowd sourcing]] | 7
 10  | [[Music Stream Mixer ]]                           | 4
 11 | [[Desktop Audio Player]]                           | 2
-12 | [[Build a working chess game]] | 8
+12 | [[Build a working chess game]]                     | 9
 13 | [[Personal Soccer Training]]                       | 1
-14 | [[Meal Planning Assistant]] | 8
+14 | [[Meal Planning Assistant]]                        | 8
 15 | [[Realistic Class Reviews]] | 4
 16 | [[Podcasting Website]] | 2
 17 | [[Web-Based App for Ultimate Werewolf]] | 11
