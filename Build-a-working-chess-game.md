@@ -22,3 +22,4 @@ AI opponent for 1player chess
 * Melissa Robertson
 * Chris West
 * Mario Soto
+* James Ashdown
