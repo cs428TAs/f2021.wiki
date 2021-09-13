@@ -27,4 +27,5 @@ Daniel Buchanan,
 Brayden Wood,
 Sarah Benson,
 Chris West,
-Shaylee Kartchner
+Shaylee Kartchner,
+Mario Soto
