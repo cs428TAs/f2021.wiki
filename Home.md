@@ -33,7 +33,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 9 | [[Snow shoveling crowd sourcing]] | 9
 10  | [[Music Stream Mixer ]]                           | 5
 11 | [[Desktop Audio Player]]                           | 2
-12 | [[Build a working chess game]]                     | 12
+12 | [[Build a working chess game]]                     | 13
 13 | [[Personal Soccer Training]]                       | 2
 14 | [[Meal Planning Assistant]]                        | 10
 15 | [[Realistic Class Reviews]] | 5
