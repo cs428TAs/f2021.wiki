@@ -36,7 +36,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 12 | [[Build a working chess game]]                     | 10
 13 | [[Personal Soccer Training]]                       | 1
 14 | [[Meal Planning Assistant]]                        | 8
-15 | [[Realistic Class Reviews]] | 4
+15 | [[Realistic Class Reviews]] | 5
 16 | [[Podcasting Website]] | 2
 17 | [[Web-Based App for Ultimate Werewolf]] | 11
 18 | [[Ceph Windows Integration]] | 1
