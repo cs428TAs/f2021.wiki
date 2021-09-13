@@ -23,3 +23,4 @@ AI opponent for 1player chess
 * Chris West
 * Mario Soto
 * James Ashdown
+* Reagan Weston
