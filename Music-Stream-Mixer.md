@@ -21,3 +21,4 @@ Also Open to doing a mobile version
 * Daniel Buchanan
 * Gage Meservy
 * Chris Kitras
+* Reagan Weston
