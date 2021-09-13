@@ -24,3 +24,4 @@ AI opponent for 1player chess
 * Mario Soto
 * James Ashdown
 * Reagan Weston
+* Dallen Aquino
