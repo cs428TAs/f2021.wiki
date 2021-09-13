@@ -29,4 +29,5 @@ Sarah Benson,
 Chris West,
 Shaylee Kartchner,
 Mario Soto,
-Reagan Weston
+Reagan Weston,
+Alyssa Thomason
