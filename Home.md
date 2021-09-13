@@ -24,7 +24,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird]]                                      | 1
 2   | [[My Cool Project]]                               | 2
-3   | [[Live Like a Local]]                             | 9
+3   | [[Live Like a Local]]                             | 10
 4   | [[Valeria Board Game]]                            | 13
 5   | [[GameBoy Emulator]]                              | 14
 6   | [[SSH Client]]                                    | 2
