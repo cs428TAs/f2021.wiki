@@ -21,3 +21,4 @@ Interested:
 * Shaylee Kartchner
 * Caleb Gregory
 * Reagan Weston
+* Jason Smith
