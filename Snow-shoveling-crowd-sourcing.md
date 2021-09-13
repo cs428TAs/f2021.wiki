@@ -22,3 +22,4 @@ Homeowners, landlords, and small businesses need their driveways shoveled in the
 * Ian Kirkham
 * Corey Devenport
 * Chris Dutson
+* Reagan Weston
