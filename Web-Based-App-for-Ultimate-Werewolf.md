@@ -22,3 +22,4 @@ Interested:
 * Caleb Gregory
 * Reagan Weston
 * Jason Smith
+* Trace Hale
