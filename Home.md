@@ -35,7 +35,7 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 11 | [[Desktop Audio Player]]                           | 2
 12 | [[Build a working chess game]]                     | 12
 13 | [[Personal Soccer Training]]                       | 2
-14 | [[Meal Planning Assistant]]                        | 9
+14 | [[Meal Planning Assistant]]                        | 10
 15 | [[Realistic Class Reviews]] | 5
 16 | [[Podcasting Website]] | 2
 17 | [[Web-Based App for Ultimate Werewolf]] | 13
