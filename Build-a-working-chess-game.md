@@ -21,3 +21,4 @@ AI opponent for 1player chess
 * Caleb Sly
 * Melissa Robertson
 * Chris West
+* Mario Soto
