@@ -30,4 +30,5 @@ Chris West,
 Shaylee Kartchner,
 Mario Soto,
 Reagan Weston,
-Alyssa Thomason
+Alyssa Thomason,
+Dallen Aquino
