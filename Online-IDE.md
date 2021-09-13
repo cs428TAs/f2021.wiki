@@ -21,3 +21,4 @@ A simple web app to write and run code. We'd probably target Python first, but w
 * Curtis Larsen
 * Megan Thornton
 * Chris Kitras
+* Jason Smith
