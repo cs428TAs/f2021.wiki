@@ -28,4 +28,5 @@ Brayden Wood,
 Sarah Benson,
 Chris West,
 Shaylee Kartchner,
-Mario Soto
+Mario Soto,
+Reagan Weston
