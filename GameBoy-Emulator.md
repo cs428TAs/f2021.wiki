@@ -32,3 +32,4 @@ We would have to emulate the GameBoy's CPU, memory (MMU) and graphics (PPU). Aud
 * Andrew Bowden
 * Chris Kitras
 * James Ashdown
+* Jason Smith
