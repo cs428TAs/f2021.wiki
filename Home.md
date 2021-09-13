@@ -30,12 +30,12 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 6   | [[SSH Client]]                                    | 2
 7   | [[Online IDE]]                                    | 4
 8   | [[Automate Sucky Government Audits :)]]           | 6 
-9 | [[Snow shoveling crowd sourcing]] | 7
+9 | [[Snow shoveling crowd sourcing]] | 8
 10  | [[Music Stream Mixer ]]                           | 4
 11 | [[Desktop Audio Player]]                           | 2
-12 | [[Build a working chess game]]                     | 11
+12 | [[Build a working chess game]]                     | 12
 13 | [[Personal Soccer Training]]                       | 1
-14 | [[Meal Planning Assistant]]                        | 8
+14 | [[Meal Planning Assistant]]                        | 9
 15 | [[Realistic Class Reviews]] | 5
 16 | [[Podcasting Website]] | 2
 17 | [[Web-Based App for Ultimate Werewolf]] | 11
