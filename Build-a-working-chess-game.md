@@ -10,18 +10,11 @@ Reversal/replay of last move
 Color/design selection for board and pieces
 AI opponent for 1player chess
 
-# Interested
+# Team Members
 * Taylor Shiozawa
-* Andrew Bowden
-* Gage Meservy
-* Stephanie Ashby
-* Curtis Larsen
-* Chris Dutson
-* Tyla Merrill
-* Caleb Sly
-* Melissa Robertson
-* Chris West
+* Benjamin Robinson
+* Daniel Buchanan
+* Josh Rathke
 * Mario Soto
-* James Ashdown
-* Reagan Weston
 * Dallen Aquino
+* Ahston Ewell
