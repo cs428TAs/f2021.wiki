@@ -7,3 +7,4 @@ Designed in java using android studio. Requires the creation of a server to stor
 ## Ideal Team Size
 Team members: 3
 ## Interested People
+* Jason Smith
