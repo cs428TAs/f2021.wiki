@@ -18,3 +18,4 @@ The current planned method to build the app is using react native. This is a jav
 * Caleb Sly
 * Melissa Robertson
 * Shaylee Kartchner
+* Jason Smith
