@@ -9,17 +9,11 @@ Valeria is a game based around building a kingdom full of citizens, who generate
 Create a phone application to play the board game Valeria.
 ### Method
 The current planned method to build the app is using react native. This is a javascript framework that would allow the app to be developed for IOS and Android simultaneously.
-## Interested
+## Team Members
 * Jared Jacob
-* Jacob West
-* Gage Meservy
-* Antonius Tolman
-* Braden Borough
 * Connor Miller
-* Carter Wonnacott
-* Trace Hale
 * Tyla Merrill
 * Caleb Sly
 * Melissa Robertson
 * Shaylee Kartchner
-* Jason Smith
+* Michael Bronson
