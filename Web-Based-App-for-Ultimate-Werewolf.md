@@ -8,18 +8,12 @@ A computer could easily replace the narrator by simply having a time limit for e
 
 Proposed languages: PHP and Javascript
 
-Interested:
-* Curtis Larsen
-* Braden Borough
-* Connor Miller
-* Kai Weight
-* Carter Wonnacott
-* Tyla Merrill
-* Caleb Sly
+Team:
 * Andrew Bowden
-* Melissa Robertson
-* Shaylee Kartchner
+* Braden Borough
 * Caleb Gregory
-* Reagan Weston
+* Chris Dutson
+* Curtis Larsen
 * Jason Smith
+* Kai Weight
 * Trace Hale
