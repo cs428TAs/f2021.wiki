@@ -18,19 +18,11 @@ We would have to emulate the GameBoy's CPU, memory (MMU) and graphics (PPU). Aud
 
 
 
-## Interested
+## Team Members
 * Jared Huch
 * Ian Kirkham
-* Taylor Shiozawa
-* Daniel Buchanan
-* Caleb Gregory
 * Gage Meservy
 * Stephanie Ashby
-* Antonius Tolman
 * Carter Wonnacott
-* Tyla Merrill
-* Andrew Bowden
 * Chris Kitras
 * James Ashdown
-* Jason Smith
-* Ashton Ewell
