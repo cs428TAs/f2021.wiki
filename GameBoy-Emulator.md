@@ -12,8 +12,8 @@ We would have to emulate the GameBoy's CPU, memory (MMU) and graphics (PPU). Aud
 
 
 ## Technologies?
-* GB emulators are pretty language agnostic. I'd be happy to use Typescript/JavaScript, Python, Java, C/C++, Swift, or Rust to build this.
-* OpenGL/WebGL for rendering the graphics
+* C++
+* SDL2 for application/render code
 
 
 
