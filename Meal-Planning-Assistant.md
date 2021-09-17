@@ -15,6 +15,18 @@ The Meal Planning Assistant aims to automate the process and the allow for tweak
 Flexible, but I think using Kotlin (or Java) for the API and a MYSQL DB would be good.
 _Note: I think Mongo would be better for the DB, but I've never used it before. If someone else knows how to use Mongo, then that sounds great._
 
+# Tasks _(this will likely change as we work, but this is a place to start)_
+
+- Create a Database Schema
+    - implement Database
+        - Method to add recipes
+        - Methods to retrieve recipes according to feature (not sure exactly what the signature will look like on this one yet)
+- Decide how user will interact with System
+    - Adding recipe
+    - Input meal plan criteria
+- Decide how randomizer will interact with database and with user
+    - Implement Meal Randomizer
+
 # Team Members
 
 * Antonius Tolman
