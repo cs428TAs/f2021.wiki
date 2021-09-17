@@ -14,16 +14,13 @@ The Meal Planning Assistant aims to automate the process and the allow for tweak
 # Technologies
 Flexible, but I think using Kotlin (or Java) for the API and a MYSQL DB would be good.
 _Note: I think Mongo would be better for the DB, but I've never used it before. If someone else knows how to use Mongo, then that sounds great._
-# Interested
 
-* Chris West
-* Jacob West (If I do this project, I would LOVE to expand it to planning breakfast, lunch, and dinner by daily macronutrient goals for both losing/gaining weight). Building this tool would really help me with my dieting :)
-* Stephanie Ashby
-* Sarah Benson
-* Brayden Wood
+# Team Members
+
+* Antonius Tolman
+* Christopher West
 * Corey Devenport
-* Tyla Merrill
+* Jacob West
 * Megan Thornton
-* Melissa Robertson
 * Reagan Weston
-* Alyssa Thomason
+* Sarah Benson
