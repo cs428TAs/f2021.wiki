@@ -6,6 +6,15 @@ For those who haven't played Ultimate Werewolf before: It's a game like Mafia.  
 
 A computer could easily replace the narrator by simply having a time limit for each day/night (like Jackbox games) and having each player vote on their phones.  Additional roles in the game such as Seer, Bodyguard, and the Tanner can be added to make things more interesting if time allows.
 
+Minimum Viable Product:
+* Start a game
+* User devices can connect to Host Computer through a web browser via LAN
+* Users can see and play their role on their respective devices
+* Host computer assigns roles and moderates votes to night/day.
+* During night, werewolves vote to kill a villager player.
+* During day, everyone votes to kill a (hopefully) werewolf player (assuming villagers' perspective).
+* Game ends when only villagers or werewolves are left.
+
 Proposed languages: PHP and Javascript
 
 Team:
