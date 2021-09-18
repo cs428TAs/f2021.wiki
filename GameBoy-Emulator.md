@@ -11,10 +11,9 @@ We would have to emulate the GameBoy's CPU, memory (MMU) and graphics (PPU). Aud
 
 
 
-## Technologies?
+## Technologies
 * C++
 * SDL2 for application/render code
-
 
 
 
@@ -26,3 +25,8 @@ We would have to emulate the GameBoy's CPU, memory (MMU) and graphics (PPU). Aud
 * Carter Wonnacott
 * Chris Kitras
 * James Ashdown
+
+
+
+## Source Code
+[Github Repo](https://github.com/jhuch-cs/gb-emulator)
