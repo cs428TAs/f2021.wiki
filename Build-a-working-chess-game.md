@@ -2,7 +2,7 @@
 I would like to build an interactive 2-player 2D chess game that allows players to move pieces and win the game based on real chess rules.
 
 # Technologies
-I'd like to use Python or maybe Java for this project, but open to suggestions.
+We will use Java for this project.
 
 # Possible features/ideas
 A list of won/lost games could be kept
