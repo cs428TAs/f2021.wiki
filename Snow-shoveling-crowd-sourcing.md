@@ -3,7 +3,7 @@ Homeowners, landlords, and small businesses need their driveways shoveled in the
 
 ## Team
 **Members:** Tyler Karren, Alyssa Thomason, Brayden Wood, Ethan Fine
-**Roles:** 
+### Roles: 
 * Product Manager
 * UX Design
 * Front-end Dev
