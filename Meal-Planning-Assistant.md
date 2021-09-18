@@ -18,7 +18,10 @@ _Note: I think Mongo would be better for the DB, but I've never used it before. 
 # Tasks _(this will likely change as we work, but this is a place to start)_
 
 **I tiered the list such that high level tasks should be done before lower level tasks**
-
+- Plan the MVP (minimum viable product)
+    - determine the features we're providing 
+    - Architecture / language / technology planned
+    - distribution of tasks 
 - Create a Database Schema
     - implement Database
         - Method to add recipes
