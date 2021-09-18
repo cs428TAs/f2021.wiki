@@ -5,10 +5,10 @@ I would like to build an interactive 2-player 2D chess game that allows players 
 We will use Java for this project.
 
 # Possible features/ideas
-A list of won/lost games could be kept
-Reversal/replay of last move
-Color/design selection for board and pieces
-AI opponent for 1player chess
+ * A list of won/lost games could be kept
+ * Reversal/replay of last move
+ * Color/design selection for board and pieces
+ * AI opponent for 1player chess
 
 # Team Members
 * Taylor Shiozawa
