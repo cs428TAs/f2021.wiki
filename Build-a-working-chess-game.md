@@ -17,4 +17,4 @@ We will use Java for this project.
 * Josh Rathke
 * Mario Soto
 * Dallen Aquino
-* Ahston Ewell
+* Ashton Ewell
