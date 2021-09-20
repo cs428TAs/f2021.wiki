@@ -9,6 +9,26 @@ Valeria is a game based around building a kingdom full of citizens who generate 
 Create a phone application to play the board game Valeria. 
 ### Details
 We will build the app using React Native so that it can be developed for IOS and Android simultaneously. Players will play against AI rather than other people. The current plan is to implement the whole game, but scope will be narrowed as necessary.
+## Project Roles
+#### Project Manager : Caleb Sly
+  * Fill
+#### Chief Architect : Jared Jacob
+  * Design backend implementations of the game
+  * Communicate with all team members and Project manager
+  * Final say with design issues
+  * Assist other team members with troubleshooting and bugs
+#### Quality Assurance : Shaylee Kartchner
+  * Fill
+#### UX/UI Designer & Developer : Tyla Merrill
+  * Fill
+#### UX/UI Designer & Developer : Melissa Robertson
+  * Fill
+#### Backend Developer : Connor Miller
+  * Fill
+#### AI Specialist : Michael Bronson
+  * Fill
+
+
 ## Team Members
 * Jared Jacob
 * Connor Miller
