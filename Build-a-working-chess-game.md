@@ -13,6 +13,22 @@ We will use Java for this project.
 # ORG Chart
 [Click here to view our ORG chart](https://drive.google.com/file/d/1kIfnICiK5pRgxn9idjLXT8-lnh_5_7aG/view?usp=sharing)
 
+# Team Roles
+### Product Manager
+* Taylor Shiozawa
+
+### Software Architect
+* Josh Rathke
+
+### Frontend Developers
+* Benjamin Robinson
+* Daniel Buchanan
+
+### Backend Developers
+* Mario Soto
+* Dallen Aquino
+* Ashton Ewell
+
 # Team Members
 * Taylor Shiozawa
 * Benjamin Robinson
