@@ -10,6 +10,9 @@ We will use Java for this project.
  * Color/design selection for board and pieces
  * AI opponent for 1player chess
 
+# ORG Chart
+![](https://drive.google.com/file/d/1kIfnICiK5pRgxn9idjLXT8-lnh_5_7aG/view?usp=sharing)
+
 # Team Members
 * Taylor Shiozawa
 * Benjamin Robinson
