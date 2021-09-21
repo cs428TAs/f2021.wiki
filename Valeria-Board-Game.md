@@ -11,7 +11,9 @@ Create a phone application to play the board game Valeria.
 We will build the app using React Native so that it can be developed for IOS and Android simultaneously. Players will play against AI rather than other people. The current plan is to implement the whole game, but scope will be narrowed as necessary.
 ## Project Roles
 #### Project Manager : Caleb Sly
-  * Fill
+  * Manage communication between all team members
+  * Maintain project schedule and help team members be aware of upcoming milestones
+  * Cover logistical issues (Status reports including billable hours, minutes during meetings, scheduling rooms for team meetings, etc). 
 #### Chief Architect : Jared Jacob
   * Design backend implementations of the game
   * Communicate with all team members and Project manager
