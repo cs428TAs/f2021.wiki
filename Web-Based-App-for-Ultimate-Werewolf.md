@@ -26,3 +26,8 @@ Team:
 * Jason Smith
 * Kai Weight
 * Trace Hale
+
+
+
+Organization Chart:
+https://docs.google.com/document/d/1Uoe67Udmplh1RIGnjwmr14BGQM7Hd2Xivmurub5DVzg/edit?usp=sharing
