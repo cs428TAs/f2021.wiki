@@ -1,3 +1,8 @@
+# Git Respositories
+
+- [meal-planning-assistant-api](https://github.com/Chris4942/meal-planning-assistant-api)
+- TODO: front-end
+
 # Inspiration
 
 My wife meal plans each week before going to the grocery store. She has a list of recipes that she keeps in a directory on her computer that she chooses from; however, this can easily become a tedious task.
