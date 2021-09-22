@@ -30,7 +30,7 @@ The Meal Manager aims to automate the process of meal planning and the allow for
 
 [View Org Chart](https://docs.google.com/document/d/1QkwqG7jdFbcL3cNVQ4-ZDsaXBhmW8BzVY_WGPelTrLI/view?usp=sharing)
 
-[Week 1 Status Report] (https://docs.google.com/spreadsheets/d/19N6uqNdbmFAFLQ58AZo359DHcoJN0Iqt/edit#gid=527513896)
+[Week 1 Status Report](https://docs.google.com/spreadsheets/d/19N6uqNdbmFAFLQ58AZo359DHcoJN0Iqt/edit#gid=527513896)
 
 # Role Descriptions
 ## Project Manager (aka Coordination Guru) (Megan Thornton)
