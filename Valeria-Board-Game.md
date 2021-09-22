@@ -22,7 +22,8 @@ We will build the app using React Native so that it can be developed for IOS and
 #### Quality Assurance : Shaylee Kartchner
   * Fill
 #### UX/UI Designer & Developer : Tyla Merrill
-  * Fill
+  * Work with other UI designer to design a pleasant, simple, and consistent UI
+  * Write front-end code, focusing on the screen showing all the available cards (citizens, monsters, and domains) and the screen showing the close-up view of a card
 #### UX/UI Designer & Developer : Melissa Robertson
   * Fill
 #### Backend Developer : Connor Miller
