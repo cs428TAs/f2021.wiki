@@ -3,39 +3,19 @@
 - [meal-planning-assistant-api](https://github.com/Chris4942/meal-planning-assistant-api)
 - TODO: front-end
 
-# Inspiration
-
-My wife meal plans each week before going to the grocery store. She has a list of recipes that she keeps in a directory on her computer that she chooses from; however, this can easily become a tedious task.
-
 # Description
 
-The Meal Planning Assistant aims to automate the process and the allow for tweaks to the recipe. It would in and end product require a dB, an API and a frontend, but I think for this project, only a DB and an API would be necessary and instead of setting up actual network calls, we could just connect it to a terminal.
+The Meal Manager aims to automate the process of meal planning and the allow for tweaks to the recipe. It would in and end product require a dB, an API and a frontend, but I think for this project, only a DB and an API would be necessary and instead of setting up actual network calls, we could just connect it to a terminal.
 
 ## Features:
 - A database of recipes
     - recipes can be tagged with attributes (ev. "Ovenless", "Gluten Free", "Under 30 minutes", "One-pot" etc.)
 - A randomizer can be used to plan recipes for the week with certain constraints (eg. It's summertime and hot, so all recipes must be "Ovenless" or we're having our Vegan friend over on Tuesday for dinner, so Dinner on Tuesday needs to be "Vegan")
+- Ability to get a random recipe based on ingredients given (eg. "I only have a,b,c - what can I make?")
 
 # Technologies
-Flexible, but I think using Kotlin (or Java) for the API and a MYSQL DB would be good.
-_Note: I think Mongo would be better for the DB, but I've never used it before. If someone else knows how to use Mongo, then that sounds great._
-
-# Tasks _(this will likely change as we work, but this is a place to start)_
-
-**I tiered the list such that high level tasks should be done before lower level tasks**
-- Plan the MVP (minimum viable product)
-    - determine the features we're providing 
-    - Architecture / language / technology planned
-    - distribution of tasks 
-- Create a Database Schema
-    - implement Database
-        - Method to add recipes
-        - Methods to retrieve recipes according to feature (not sure exactly what the signature will look like on this one yet)
-- Decide how user will interact with System
-    - Adding recipe
-    - Input meal plan criteria
-- Decide how randomizer will interact with database and with user
-    - Implement Meal Randomizer
+* DB: MongoDB
+* Back-end: Koltin
 
 # Team Members
 
@@ -46,3 +26,45 @@ _Note: I think Mongo would be better for the DB, but I've never used it before. 
 * Megan Thornton
 * Reagan Weston
 * Sarah Benson
+
+
+[View Org Chart](https://docs.google.com/document/d/1QkwqG7jdFbcL3cNVQ4-ZDsaXBhmW8BzVY_WGPelTrLI/view?usp=sharing)
+
+# Role Descriptions
+## Project Manager (aka Coordination Guru)
+* Plan and coordinate meetings amongst group members as needed
+* Coordinate with the chief architect about decisions being made, progress etc.
+* Direct efforts of full stack developer based on needs seen in front end or back end group
+* Complete and submit status reports
+## Chief Architect
+* Responsible for the vision of the project
+* Report to the project manager about the status of the project and decisions being made
+* Oversee efforts of font-end and back-end architects 
+* Should be on every PR 
+## Front End
+### Architect
+* Responsible for the vision of the front end
+* Coordinate with and report to the chief architect about design and implementation ideas 
+* Should review and approve any PR from back end team 
+* Oversee work of developer 
+* Develop code 
+### Developer
+* Implement the vision of architects
+* Responsible for QA (every PR should have unit tests as able)
+## Back End
+### Architect and DBA
+* Responsible for the vision of the back end, including the database schema
+* Coordinate with and report to the chief architect about design and implementation ideas 
+* Should review and approve any PR from front end team 
+* Oversee work of developer 
+* Develop code 
+### Developer
+* Implement the vision of architects
+* Responsible for QA (every PR should have unit tests as able)
+## Full-Stack Developer
+* Follow the direction of the project manager as to where focuses should be
+* Report to the project manager and architect of respective efforts (eg: front-end architect if working with front-end)
+* Implement in areas where teams need extra help 
+* Coordinate with the architects about any problems seen (because they are working directly with both codebases)
+
+
