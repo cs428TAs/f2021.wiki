@@ -68,5 +68,5 @@ The Meal Manager aims to automate the process of meal planning and the allow for
 * Coordinate with the architects about any problems seen (because they are working directly with both codebases)
 
 
-#Status Reports
+# Status Reports
 [Week 1 Status Report](https://docs.google.com/spreadsheets/d/19N6uqNdbmFAFLQ58AZo359DHcoJN0Iqt/edit#gid=527513896)
