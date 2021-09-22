@@ -24,9 +24,9 @@ We will build the app using React Native so that it can be developed for IOS and
 #### UX/UI Designer & Developer : Tyla Merrill
   * Work with other UI designer to design a pleasant, simple, and consistent UI
   * Write front-end code, focusing on the screen showing all the available cards (citizens, monsters, and domains) and the screen showing the close-up view of a card
-#### UX/UI Designer & Developer : Melissa Robertson
+#### UX/UI Designer & Developer : Connor Miller
   * Fill
-#### Backend Developer : Connor Miller
+#### Backend Developer : Melissa Robertson
   * Fill
 #### AI Specialist : Michael Bronson
   * Fill
