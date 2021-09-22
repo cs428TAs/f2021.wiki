@@ -69,4 +69,4 @@ The Meal Manager aims to automate the process of meal planning and the allow for
 
 
 # Status Reports
-[Week 1 Status Report](https://docs.google.com/spreadsheets/d/19N6uqNdbmFAFLQ58AZo359DHcoJN0Iqt/edit#gid=527513896)
+* [Week 1 Status Report](https://docs.google.com/spreadsheets/d/19N6uqNdbmFAFLQ58AZo359DHcoJN0Iqt/edit#gid=527513896)
