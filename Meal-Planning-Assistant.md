@@ -31,37 +31,37 @@ The Meal Manager aims to automate the process of meal planning and the allow for
 [View Org Chart](https://docs.google.com/document/d/1QkwqG7jdFbcL3cNVQ4-ZDsaXBhmW8BzVY_WGPelTrLI/view?usp=sharing)
 
 # Role Descriptions
-## Project Manager (aka Coordination Guru)
+## Project Manager (aka Coordination Guru) (Megan Thornton)
 * Plan and coordinate meetings amongst group members as needed
 * Coordinate with the chief architect about decisions being made, progress etc.
 * Direct efforts of full stack developer based on needs seen in front end or back end group
 * Complete and submit status reports
-## Chief Architect
+## Chief Architect (Christopher West)
 * Responsible for the vision of the project
 * Report to the project manager about the status of the project and decisions being made
 * Oversee efforts of font-end and back-end architects 
 * Should be on every PR 
 ## Front End
-### Architect
+### Architect (Corey Devenport)
 * Responsible for the vision of the front end
 * Coordinate with and report to the chief architect about design and implementation ideas 
 * Should review and approve any PR from back end team 
 * Oversee work of developer 
 * Develop code 
-### Developer
+### Developer (Jacob West)
 * Implement the vision of architects
 * Responsible for QA (every PR should have unit tests as able)
 ## Back End
-### Architect and DBA
+### Architect and DBA (Reagan Weston)
 * Responsible for the vision of the back end, including the database schema
 * Coordinate with and report to the chief architect about design and implementation ideas 
 * Should review and approve any PR from front end team 
 * Oversee work of developer 
 * Develop code 
-### Developer
+### Developer (Antonius Tolman)
 * Implement the vision of architects
 * Responsible for QA (every PR should have unit tests as able)
-## Full-Stack Developer
+## Full-Stack Developer (Sarah Benson)
 * Follow the direction of the project manager as to where focuses should be
 * Report to the project manager and architect of respective efforts (eg: front-end architect if working with front-end)
 * Implement in areas where teams need extra help 
