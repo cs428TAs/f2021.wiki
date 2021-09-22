@@ -27,7 +27,9 @@ We will build the app using React Native so that it can be developed for IOS and
 #### UX/UI Designer & Developer : Connor Miller
   * Fill
 #### Backend Developer : Melissa Robertson
-  * Fill
+  * Implement backend and business logic as designed by Architect
+  * Develop implementations for backend architecture to handle game state and logic
+  * Work with AI Specialist to write AI business logic
 #### AI Specialist : Michael Bronson
   * Fill
 
