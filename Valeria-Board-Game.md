@@ -19,8 +19,9 @@ We will build the app using React Native so that it can be developed for IOS and
   * Communicate with all team members and Project manager
   * Final say with design issues
   * Assist other team members with troubleshooting and bugs
-#### Quality Assurance : Shaylee Kartchner
-  * Fill
+#### Quality Assurance & Backend Developer : Shaylee Kartchner
+  * Ensure product quality through unit testing of the code as well as user testing
+  * Assist in the development of backend business/game logic as designed by Architect
 #### UX/UI Designer & Developer : Tyla Merrill
   * Work with other UI designer to design a pleasant, simple, and consistent UI
   * Write front-end code, focusing on the screen showing all the available cards (citizens, monsters, and domains) and the screen showing the close-up view of a card
