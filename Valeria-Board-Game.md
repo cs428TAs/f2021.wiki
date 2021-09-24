@@ -35,6 +35,8 @@ We will build the app using React Native so that it can be developed for IOS and
 #### AI Specialist : Michael Bronson
   * Fill
 
+##Org Chart
+
 
 ## Team Members
 * Jared Jacob
