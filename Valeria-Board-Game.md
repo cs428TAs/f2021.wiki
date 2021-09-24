@@ -37,7 +37,6 @@ We will build the app using React Native so that it can be developed for IOS and
 
 ## Org Chart
 https://drive.google.com/file/d/1iJcdhKeoBxXBDlvASUXEjtQgGHQj0p0Y/view?usp=sharing
-![org chart](https://drive.google.com/file/d/1iJcdhKeoBxXBDlvASUXEjtQgGHQj0p0Y/view?usp=sharing)
 
 ## Team Members
 * Jared Jacob
@@ -47,3 +46,4 @@ https://drive.google.com/file/d/1iJcdhKeoBxXBDlvASUXEjtQgGHQj0p0Y/view?usp=shari
 * Melissa Robertson
 * Shaylee Kartchner
 * Michael Bronson
+
