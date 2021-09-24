@@ -26,7 +26,8 @@ We will build the app using React Native so that it can be developed for IOS and
   * Work with other UI designer to design a pleasant, simple, and consistent UI
   * Write front-end code, focusing on the screen showing all the available cards (citizens, monsters, and domains) and the screen showing the close-up view of a card
 #### UX/UI Designer & Developer : Connor Miller
-  * Fill
+  * Work with other UI designer to design a pleasant, simple, and consistent UI
+  * Write front-end code, focusing on the screen showing all the available cards (citizens, monsters, and domains) and the screen showing the close-up view of a card
 #### Backend Developer : Melissa Robertson
   * Implement backend and business logic as designed by Architect
   * Develop implementations for backend architecture to handle game state and logic
