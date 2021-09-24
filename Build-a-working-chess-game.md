@@ -37,3 +37,17 @@ We will use Java for this project.
 * Mario Soto
 * Dallen Aquino
 * Ashton Ewell
+
+# Billable Hours
+
+## Week of Sat, Sep 25, 2021
+
+| Name              | Total Hours   | 
+| -------------     | ------------- |
+| Taylor Shiozawa   | 1             |
+| Benjamin Robinson | 1             |
+| Daniel Buchanan   | 1             |
+| Josh Rathke       | 1             |
+| Mario Soto        | 1             |
+| Dallen Aquino     | 1             |
+| Ashton Ewell      | 1             |   
