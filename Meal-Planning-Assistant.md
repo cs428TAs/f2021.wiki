@@ -1,7 +1,7 @@
 # Git Respositories
 
 - [meal-planning-assistant-api](https://github.com/Chris4942/meal-planning-assistant-api)
-- TODO: front-end
+- [meal-planning-assistant-front-end](https://github.com/YoungCree/meal-planning-assistant-front-end)
 
 # Description
 
