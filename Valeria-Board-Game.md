@@ -33,7 +33,8 @@ We will build the app using React Native so that it can be developed for IOS and
   * Develop implementations for backend architecture to handle game state and logic
   * Work with AI Specialist to write AI business logic
 #### AI Specialist : Michael Bronson
-  * Fill
+  * Design at least one algorithm for computer player of Valeria
+  * Work with Backend to implement this "AI" player
 
 ## Org Chart
 [Org Chart](https://drive.google.com/file/d/1iJcdhKeoBxXBDlvASUXEjtQgGHQj0p0Y/view?usp=sharing)
