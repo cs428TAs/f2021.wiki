@@ -45,7 +45,7 @@ We will use Java for this project.
 | Name              | Total Hours   | 
 | -------------     | ------------- |
 | Taylor Shiozawa   | 3             |
-| Benjamin Robinson | 1             |
+| Benjamin Robinson | 3             |
 | Daniel Buchanan   | 1             |
 | Josh Rathke       | 3             |
 | Mario Soto        | 1             |
