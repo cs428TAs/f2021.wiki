@@ -27,7 +27,7 @@ The Meal Manager aims to automate the process of meal planning and the allow for
 * Reagan Weston
 * Sarah Benson
 
-
+# Org Chart
 [View Org Chart](https://docs.google.com/document/d/1QkwqG7jdFbcL3cNVQ4-ZDsaXBhmW8BzVY_WGPelTrLI/view?usp=sharing)
 
 # Role Descriptions
