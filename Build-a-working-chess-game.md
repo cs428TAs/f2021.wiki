@@ -50,4 +50,4 @@ We will use Java for this project.
 | Josh Rathke       | 3             |
 | Mario Soto        | 1             |
 | Dallen Aquino     | 3             |
-| Ashton Ewell      | 1             |   
+| Ashton Ewell      | 3             |   
