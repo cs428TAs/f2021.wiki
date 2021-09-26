@@ -29,6 +29,6 @@ Team:
 
 
 
-Organization Chart:
+Organization Chart and week one times, pictured at bottom of google doc:
 https://docs.google.com/document/d/1Uoe67Udmplh1RIGnjwmr14BGQM7Hd2Xivmurub5DVzg/edit?usp=sharing
 
