@@ -3,12 +3,29 @@ Homeowners, landlords, and small businesses need their driveways shoveled in the
 
 ## Team
 **Members:** Tyler Karren, Alyssa Thomason, Brayden Wood, Ethan Fine
-### Roles: 
-* Product Manager
-* UX Design
-* Front-end Dev
-* Back-end Dev
-* QA
+### Roles & Responsibilities:
+Project Manager & UX Design (Alyssa Thomason)
+* Keep the team on track and maintains deadlines
+* Submit weekly status reports
+* Establish initial wireframes for the screens of the app
+* Ensure the app is built to UI specifications
+
+Chief Architect (Brayden Wood)
+* Lead the overall design of the architecture for the project
+* Assist the frontend manager and backend manager in implementing features
+* Manage communication between the Project Manager and the developers
+* Manage the use of the technologies that we will be using, specifically, React Native and Firebase
+
+Front End Manager (Ethan Fine)
+* Work with Alyssa, the UX Designer, to establish front end requirements
+* Work with Brayden to set up a code structure to meet these requirements
+* Do most of the primary front end working, getting assistance from Tyler and Brayden as needed.
+
+Back End / Database Manager (Tyler Karren)
+* Configure app with backend technologies
+* Business data design/management
+* API calls/interfacing
+* App state management
 
 ## Technologies
 * Frontend: Mobile app with React Native
@@ -26,13 +43,8 @@ Homeowners, landlords, and small businesses need their driveways shoveled in the
 * Ability to report bad workers
 * Take care of payment in-app
 
-## Interested
-* Brayden Wood
-* Tyler Karren
-* Taylor Shiozawa
-* Jacob West
-* Ian Kirkham
-* Corey Devenport
-* Chris Dutson
-* Reagan Weston
-* Jason Smith
+## Status Reports
+* [Status Report 1](https://docs.google.com/spreadsheets/d/1N7gVENbi6KdEzelJKlY9_s2r31jX6kqK/edit?usp=sharing&ouid=110545460393432404922&rtpof=true&sd=true)
+
+## Deliverables
+* [Org Chart](https://drive.google.com/file/d/1AOLn4YHkFmD8Qku_mDaLbVF6mi66P2v1/view?usp=sharing)
