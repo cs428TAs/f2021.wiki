@@ -42,12 +42,4 @@ We will use Java for this project.
 
 ## Week of Sat, Sep 25, 2021
 
-| Name              | Total Hours   | 
-| -------------     | ------------- |
-| Taylor Shiozawa   | 3             |
-| Benjamin Robinson | 3             |
-| Daniel Buchanan   | 1             |
-| Josh Rathke       | 3             |
-| Mario Soto        | 1             |
-| Dallen Aquino     | 3             |
-| Ashton Ewell      | 3             |   
+https://docs.google.com/spreadsheets/d/1ZdNNHIrhPXbiQteZH-vDkTLCCmTuZnWQ/edit?usp=sharing&ouid=108465564585970908299&rtpof=true&sd=true 
