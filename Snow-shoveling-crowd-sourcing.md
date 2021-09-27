@@ -35,10 +35,21 @@ Back End / Database Manager (Tyler Karren)
 **MVP**
 * Request Yard work
 * Accept Yard work
+* My Accepted Jobs
+* My Requested Jobs
 * Register for account
-* Geo-location
+* Login to account
+* Filter: Work Type
+* Work types: Snow shoveling, raking leaves, lawn mowing
 
-**Backlog**
+**Final Demo**
+* Cancel Jobs (Either party can cancel)
+* Filter: Geo-location
+* Show nearby jobs map
+* Filters for jobs map
+* Add Hourly rates/prices for jobs
+
+**If there's time**
 * Worker/Customer ratings
 * Ability to report bad workers
 * Take care of payment in-app
