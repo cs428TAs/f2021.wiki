@@ -37,7 +37,7 @@ We will build the app using React Native so that it can be developed for IOS and
   * Design at least one algorithm for computer player of Valeria
   * Work with Backend to implement this "AI" player
 
-## Org Chart
+## Deliverables
 [Org Chart](https://drive.google.com/file/d/1iJcdhKeoBxXBDlvASUXEjtQgGHQj0p0Y/view?usp=sharing)
 
 ## Team Members
