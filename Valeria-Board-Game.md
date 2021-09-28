@@ -38,7 +38,7 @@ We will build the app using React Native so that it can be developed for IOS and
   * Work with Backend to implement this "AI" player
 
 ## Deliverables
-[Org Chart](https://drive.google.com/file/d/1iJcdhKeoBxXBDlvASUXEjtQgGHQj0p0Y/view?usp=sharing)
+* [Org Chart](https://drive.google.com/file/d/1iJcdhKeoBxXBDlvASUXEjtQgGHQj0p0Y/view?usp=sharing)
 
 ## Team Members
 * Jared Jacob
