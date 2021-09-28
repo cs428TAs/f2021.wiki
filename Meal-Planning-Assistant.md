@@ -70,3 +70,4 @@ The Meal Manager aims to automate the process of meal planning and the allow for
 
 # Status Reports
 * [Status Report #1: 18-24 Sept](https://docs.google.com/spreadsheets/d/19N6uqNdbmFAFLQ58AZo359DHcoJN0Iqt/edit#gid=527513896)
+* Status Report #2: 25 Sept-1 Oct 
