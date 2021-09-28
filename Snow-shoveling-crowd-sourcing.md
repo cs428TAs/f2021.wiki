@@ -31,7 +31,7 @@ Back End / Database Manager (Tyler Karren)
 * Frontend: Mobile app with React Native
 * Backend: JavaScript with Firebase
 
-## Possible features/ideas
+## Requirements
 **MVP**
 * Request Yard work
 * Accept Yard work
