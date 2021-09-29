@@ -17,7 +17,7 @@ The Meal Manager aims to automate the process of meal planning and the allow for
 * DB: MongoDB
 * Back-end: Koltin
 
-# Team Members
+# Team Members([Org Chart](https://docs.google.com/document/d/1QkwqG7jdFbcL3cNVQ4-ZDsaXBhmW8BzVY_WGPelTrLI/view?usp=sharing))
 
 * Antonius Tolman
 * Christopher West
@@ -26,9 +26,6 @@ The Meal Manager aims to automate the process of meal planning and the allow for
 * Megan Thornton
 * Reagan Weston
 * Sarah Benson
-
-# Org Chart
-[View Org Chart](https://docs.google.com/document/d/1QkwqG7jdFbcL3cNVQ4-ZDsaXBhmW8BzVY_WGPelTrLI/view?usp=sharing)
 
 # Role Descriptions
 ## Project Manager (aka Coordination Guru) (Megan Thornton)
@@ -67,7 +64,9 @@ The Meal Manager aims to automate the process of meal planning and the allow for
 * Implement in areas where teams need extra help 
 * Coordinate with the architects about any problems seen (because they are working directly with both codebases)
 
+# Deliverables
+* [Requirements](https://docs.google.com/document/d/1P3IdqUDVL2kZ_PkbFiDQ1Y_idLhRgKBP0t6qfhSdZ4g/view?usp=sharing)
 
 # Status Reports
-* [Status Report #1: 18-24 Sept](https://docs.google.com/spreadsheets/d/19N6uqNdbmFAFLQ58AZo359DHcoJN0Iqt/edit#gid=527513896)
+* [Status Report #1: 18-24 Sept](https://docs.google.com/spreadsheets/d/19N6uqNdbmFAFLQ58AZo359DHcoJN0Iqt/view#gid=527513896)
 * Status Report #2: 25 Sept-1 Oct 
