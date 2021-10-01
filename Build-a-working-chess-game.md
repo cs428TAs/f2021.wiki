@@ -43,3 +43,9 @@ We will use Java for this project.
 ## Week of Sat, Sep 25, 2021
 
 https://docs.google.com/spreadsheets/d/1ZdNNHIrhPXbiQteZH-vDkTLCCmTuZnWQ/edit?usp=sharing&ouid=108465564585970908299&rtpof=true&sd=true 
+
+# Requirements Chart
+
+## OCT 2, 2021
+
+https://docs.google.com/document/d/1HrgwZ2vjMXunxS-dl7_ArAOvHbVs_-IBwkIFrQaETIc/edit?usp=sharing
