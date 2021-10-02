@@ -40,9 +40,13 @@ We will use Java for this project.
 
 # Billable Hours
 
-## Week of Sat, Sep 25, 2021
+## Week of Sep 25, 2021
 
 https://docs.google.com/spreadsheets/d/1ZdNNHIrhPXbiQteZH-vDkTLCCmTuZnWQ/edit?usp=sharing&ouid=108465564585970908299&rtpof=true&sd=true 
+
+## Week of Oct 2, 2021
+
+https://docs.google.com/spreadsheets/d/1jHwJfzsNHiwoxJe35dhrGDUDYAyY1haB/edit?usp=sharing&ouid=108465564585970908299&rtpof=true&sd=true
 
 # Requirements Chart
 
