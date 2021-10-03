@@ -36,3 +36,6 @@ We would have to emulate the GameBoy's CPU, memory (MMU) and graphics (PPU). Aud
 
 ## Org Chart and Roles
 [Org Chart and Roles](https://github.com/jhuch-cs/gb-emulator/wiki/Org-Chart-and-Roles)
+
+## Requirements
+[Requirements](https://docs.google.com/document/d/1ly2egZoeekfQ_4Q-6zm_exw4w3MvnNMO_PPz92UlkoA/edit?usp=sharing)
