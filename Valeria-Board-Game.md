@@ -55,3 +55,4 @@ We will build the app using React Native so that it can be developed for IOS and
 ## Status Reports
 * [Status Report 1](https://docs.google.com/spreadsheets/d/1hiSEg67JF365p-iAIMYA1-Kvf6DVMiG0cSeUUAEWjt4/edit?usp=sharing)
 * [Status Report 2](https://docs.google.com/spreadsheets/d/1QraoxCZ3XzFj6624at6YomUhDFeX0d90tYXqv_UThBM/edit?usp=sharing)
+* [Status Report 3](https://docs.google.com/spreadsheets/d/1MeNNzYpzMjSKBaXGyqL22zT99Tj91FjIa8MXdTWaPw8/edit?usp=sharing)
