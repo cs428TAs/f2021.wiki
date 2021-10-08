@@ -53,3 +53,13 @@ https://docs.google.com/spreadsheets/d/1jHwJfzsNHiwoxJe35dhrGDUDYAyY1haB/edit?us
 ## OCT 2, 2021
 
 https://docs.google.com/document/d/1HrgwZ2vjMXunxS-dl7_ArAOvHbVs_-IBwkIFrQaETIc/edit?usp=sharing
+
+# PERT and Gantt Charts
+
+## PERT Chart
+
+https://drive.google.com/file/d/1hExJsOKasYY6KA3VSUwwZrv795a48Qwl/view?usp=sharing
+
+## Gantt Chart
+
+https://drive.google.com/file/d/1P9jS11RX1T5InCdcjjeBkOrjpVhEqBD2/view?usp=sharing
