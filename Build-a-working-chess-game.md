@@ -50,8 +50,6 @@ https://docs.google.com/spreadsheets/d/1jHwJfzsNHiwoxJe35dhrGDUDYAyY1haB/edit?us
 
 # Requirements Chart
 
-## OCT 2, 2021
-
 https://docs.google.com/document/d/1HrgwZ2vjMXunxS-dl7_ArAOvHbVs_-IBwkIFrQaETIc/edit?usp=sharing
 
 # PERT and Gantt Charts
