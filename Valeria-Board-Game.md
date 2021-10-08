@@ -40,6 +40,7 @@ We will build the app using React Native so that it can be developed for IOS and
 ## Deliverables
 * [Org Chart](https://drive.google.com/file/d/1iJcdhKeoBxXBDlvASUXEjtQgGHQj0p0Y/view?usp=sharing)
 * [Requirements Document](https://docs.google.com/document/d/1nbRzpmDWzs3hqWeB7BP8E0Tzm91JAaCyhqOjBsMvaVs/edit?usp=sharing)
+* [PERT chart](https://drive.google.com/file/d/12SNvMNsWlRn7TF3sD50B-30loGCJXJZJ/view?usp=sharing)
 
 ## Team Members
 * Jared Jacob
