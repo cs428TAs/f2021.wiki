@@ -60,3 +60,4 @@ Back End / Database Manager (Tyler Karren)
 
 ## Deliverables
 * [Org Chart](https://drive.google.com/file/d/1AOLn4YHkFmD8Qku_mDaLbVF6mi66P2v1/view?usp=sharing)
+* [Gantt Chart](https://drive.google.com/file/d/1osXYJGpba_DOfBsdWeQBAuSNs30PHZs6/view?usp=sharing)
