@@ -39,3 +39,7 @@ We would have to emulate the GameBoy's CPU, memory (MMU) and graphics (PPU). Aud
 
 ## Requirements
 [Requirements](https://docs.google.com/document/d/1ly2egZoeekfQ_4Q-6zm_exw4w3MvnNMO_PPz92UlkoA/edit?usp=sharing)
+
+
+## PERT and Gantt Charts
+[Charts](https://docs.google.com/document/d/1ly2egZoeekfQ_4Q-6zm_exw4w3MvnNMO_PPz92UlkoA/edit?usp=sharing)
