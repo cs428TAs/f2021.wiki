@@ -22,22 +22,12 @@ This wiki hosts our Kickstarter projects. After the projects have either been "f
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
-1   | [[Frasgird]]                                      | 1
-2   | [[My Cool Project]]                               | 2
-3   | [[Live Like a Local]]                             | 10
-4   | [[Valeria Board Game]]                            | 13
+4   | [[Valeria Board Game]]                            | 7
 5   | [[GameBoy Emulator]]                              | 7
-6   | [[Automate Sucky Government Audits :)]]           | 7 
-7 | [[Snow shoveling crowd sourcing]] | 9
-8  | [[Music Stream Mixer ]]                           | 5
-9 | [[Desktop Audio Player]]                           | 2
-10 | [[Build a working chess game]]                     | 7
-11 | [[Personal Soccer Training]]                       | 2
-12 | [[Meal Planning Assistant]]                        | 10
-13 | [[Realistic Class Reviews]] | 6
-14 | [[Podcasting Website]] | 2
-15 | [[Web-Based App for Ultimate Werewolf]] | 13
-16 | [[Ceph Windows Integration]] | 1
-17 | [[KNV (KNV is Not Vim)]] | 3
+7   | [[Snow shoveling crowd sourcing]]                 | 4
+10  | [[Build a working chess game]]                    | 7
+12  | [[Meal Planning Assistant]]                       | 7
+15  | [[Web-Based App for Ultimate Werewolf]]           | 8
+
 
 
