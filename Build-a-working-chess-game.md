@@ -52,6 +52,10 @@ https://docs.google.com/spreadsheets/d/1jHwJfzsNHiwoxJe35dhrGDUDYAyY1haB/edit?us
 
 https://docs.google.com/spreadsheets/d/1b_NGTOwtY9NogeL4pg6XrGm8MDUVfLg8/edit?usp=sharing&ouid=108465564585970908299&rtpof=true&sd=true
 
+## Week of Oct 16, 2021
+
+https://docs.google.com/spreadsheets/d/1Nyvj2pH6UWRbdU4rr7S5y37wax4WIcmI/edit?usp=sharing&ouid=108465564585970908299&rtpof=true&sd=true
+
 # Requirements Chart
 
 https://docs.google.com/document/d/1HrgwZ2vjMXunxS-dl7_ArAOvHbVs_-IBwkIFrQaETIc/edit?usp=sharing
