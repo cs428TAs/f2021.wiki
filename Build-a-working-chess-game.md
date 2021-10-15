@@ -65,3 +65,8 @@ https://drive.google.com/file/d/1hExJsOKasYY6KA3VSUwwZrv795a48Qwl/view?usp=shari
 ## Gantt Chart
 
 https://drive.google.com/file/d/1P9jS11RX1T5InCdcjjeBkOrjpVhEqBD2/view?usp=sharing
+
+# Architecture and Design Document
+
+https://docs.google.com/document/d/1goNdl0iDEe4CErNKJbjb7R3DoeJu-WT-/edit?usp=sharing&ouid=108465564585970908299&rtpof=true&sd=true
+
