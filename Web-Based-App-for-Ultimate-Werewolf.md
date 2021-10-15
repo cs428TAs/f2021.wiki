@@ -27,8 +27,8 @@ Team:
 * Kai Weight
 * Trace Hale
 
-
-
 Organization Chart and week one and two times, pictured at bottom of google doc:
 https://docs.google.com/document/d/1Uoe67Udmplh1RIGnjwmr14BGQM7Hd2Xivmurub5DVzg/edit?usp=sharing
 
+Architecture and Design document:
+https://docs.google.com/presentation/d/1gXE3b16yeoiXWJrXCo0uWyJcjoH8AasWuTE6TAaijww/edit?usp=sharing
