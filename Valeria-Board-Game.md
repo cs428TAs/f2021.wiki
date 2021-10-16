@@ -42,6 +42,7 @@ We will build the app using React Native so that it can be developed for IOS and
 * [Requirements Document](https://docs.google.com/document/d/1nbRzpmDWzs3hqWeB7BP8E0Tzm91JAaCyhqOjBsMvaVs/edit?usp=sharing)
 * [PERT chart](https://drive.google.com/file/d/12SNvMNsWlRn7TF3sD50B-30loGCJXJZJ/view?usp=sharing)
 * [Gantt Chart](https://docs.google.com/spreadsheets/d/1j7ZSco3n98bOdRyGwNyfsbV4SVyQj7qtO53xKeYOQ4Y/edit?usp=sharing)
+* [Architecture](https://docs.google.com/document/d/1arxLA3Dla1b75vXqv0NrvvqVvEM0kCIzGcr10eKw3_A/edit?usp=sharing)
 
 ## Team Members
 * Jared Jacob
