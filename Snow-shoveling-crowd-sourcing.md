@@ -58,6 +58,7 @@ Back End / Database Manager (Tyler Karren)
 * [Status Report 1](https://docs.google.com/spreadsheets/d/1N7gVENbi6KdEzelJKlY9_s2r31jX6kqK/edit?usp=sharing&ouid=110545460393432404922&rtpof=true&sd=true)
 * [Status Report 2](https://docs.google.com/spreadsheets/d/1wmQ-wz18lymHLg2El3rj7H2kSDUOiB6W/edit?usp=sharing&ouid=110545460393432404922&rtpof=true&sd=true)
 * [Status Report 3](https://docs.google.com/spreadsheets/d/14HoeynhCfMkVcWqokC64mH5dqgeJr1fm/edit?usp=sharing&ouid=110545460393432404922&rtpof=true&sd=true)
+* [Status Report 4](https://docs.google.com/spreadsheets/d/1qqop0Er-pnFLQQhJg6TWziv6srrtotIj/edit?usp=sharing&ouid=110545460393432404922&rtpof=true&sd=true)
 
 ## Deliverables
 * [Org Chart](https://drive.google.com/file/d/1AOLn4YHkFmD8Qku_mDaLbVF6mi66P2v1/view?usp=sharing)
