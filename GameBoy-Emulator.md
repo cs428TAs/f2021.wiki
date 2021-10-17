@@ -42,3 +42,6 @@ We would have to emulate the GameBoy's CPU, memory (MMU) and graphics (PPU). Aud
 
 ## PERT and Gantt Charts
 [Charts](https://docs.google.com/spreadsheets/d/1KTzHpKTWQUjZT68BhkLSmCaNDo6v9CgO9afawd4D2JI/edit?usp=sharing) (Scroll down for PERT Chart)
+
+## Architecture and Design
+[Architecture and Design](https://docs.google.com/document/d/1YFPy5xg_Bw_0YG-NbfkmYYaS_goFtRVXO5XRqOCQeDM/edit?usp=sharing)
