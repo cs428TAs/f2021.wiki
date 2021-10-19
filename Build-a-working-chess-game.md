@@ -56,7 +56,7 @@ https://docs.google.com/spreadsheets/d/1b_NGTOwtY9NogeL4pg6XrGm8MDUVfLg8/edit?us
 
 https://docs.google.com/spreadsheets/d/1Nyvj2pH6UWRbdU4rr7S5y37wax4WIcmI/edit?usp=sharing&ouid=108465564585970908299&rtpof=true&sd=true
 
-##Week of Oct 23, 2021
+## Week of Oct 23, 2021
 
 https://docs.google.com/spreadsheets/d/1if19wV0qDE_2Vme-_NFr5GnDWWuiGjky/edit?usp=sharing&ouid=108465564585970908299&rtpof=true&sd=true
 
@@ -78,7 +78,7 @@ https://drive.google.com/file/d/1P9jS11RX1T5InCdcjjeBkOrjpVhEqBD2/view?usp=shari
 
 https://docs.google.com/document/d/1goNdl0iDEe4CErNKJbjb7R3DoeJu-WT-/edit?usp=sharing&ouid=108465564585970908299&rtpof=true&sd=true
 
-#Test Plan
+# Test Plan
 
 https://docs.google.com/document/d/1dNeM5joRd9y5FokPG2ATsVQQ51LlQd70/edit?usp=sharing&ouid=108465564585970908299&rtpof=true&sd=true
 
