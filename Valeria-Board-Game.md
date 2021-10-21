@@ -10,6 +10,22 @@ Valeria is a game based around building a kingdom full of citizens who generate 
 Create a phone application to play the board game Valeria. 
 ### Details
 We will build the app using React Native so that it can be developed for IOS and Android simultaneously. Players will play against AI rather than other people. The current plan is to implement the whole game, but scope will be narrowed as necessary.
+
+## Status Reports
+* [Status Report 1](https://docs.google.com/spreadsheets/d/1hiSEg67JF365p-iAIMYA1-Kvf6DVMiG0cSeUUAEWjt4/edit?usp=sharing)
+* [Status Report 2](https://docs.google.com/spreadsheets/d/1QraoxCZ3XzFj6624at6YomUhDFeX0d90tYXqv_UThBM/edit?usp=sharing)
+* [Status Report 3](https://docs.google.com/spreadsheets/d/1MeNNzYpzMjSKBaXGyqL22zT99Tj91FjIa8MXdTWaPw8/edit?usp=sharing)
+* [Status Report 4](https://docs.google.com/spreadsheets/d/1JjhPjtyrtP0RNp5gJ4qwXYWdTFzaDVcwTMqRmvPVGUg/edit?usp=sharing)
+* [Status Report 5](https://docs.google.com/spreadsheets/d/1DZWerBz4wTdlmB3k-ZJC2Iqr14jI0zXV4bN8eNwqTyc/edit?usp=sharing)
+
+## Deliverables
+* [Org Chart](https://drive.google.com/file/d/1iJcdhKeoBxXBDlvASUXEjtQgGHQj0p0Y/view?usp=sharing)
+* [Requirements Document](https://docs.google.com/document/d/1nbRzpmDWzs3hqWeB7BP8E0Tzm91JAaCyhqOjBsMvaVs/edit?usp=sharing)
+* [PERT chart](https://drive.google.com/file/d/12SNvMNsWlRn7TF3sD50B-30loGCJXJZJ/view?usp=sharing)
+* [Gantt Chart](https://docs.google.com/spreadsheets/d/1j7ZSco3n98bOdRyGwNyfsbV4SVyQj7qtO53xKeYOQ4Y/edit?usp=sharing)
+* [Architecture](https://docs.google.com/document/d/1arxLA3Dla1b75vXqv0NrvvqVvEM0kCIzGcr10eKw3_A/edit?usp=sharing)
+* [Testing Plan](https://docs.google.com/document/d/174fqpZy1sabnvFR9DDHy87vtuxdkLctk0VXuKwcPC7A/edit?usp=sharing)
+
 ## Project Roles
 #### Project Manager : Caleb Sly
   * Manage communication between all team members
@@ -37,14 +53,6 @@ We will build the app using React Native so that it can be developed for IOS and
   * Design at least one algorithm for computer player of Valeria
   * Work with Backend to implement this "AI" player
 
-## Deliverables
-* [Org Chart](https://drive.google.com/file/d/1iJcdhKeoBxXBDlvASUXEjtQgGHQj0p0Y/view?usp=sharing)
-* [Requirements Document](https://docs.google.com/document/d/1nbRzpmDWzs3hqWeB7BP8E0Tzm91JAaCyhqOjBsMvaVs/edit?usp=sharing)
-* [PERT chart](https://drive.google.com/file/d/12SNvMNsWlRn7TF3sD50B-30loGCJXJZJ/view?usp=sharing)
-* [Gantt Chart](https://docs.google.com/spreadsheets/d/1j7ZSco3n98bOdRyGwNyfsbV4SVyQj7qtO53xKeYOQ4Y/edit?usp=sharing)
-* [Architecture](https://docs.google.com/document/d/1arxLA3Dla1b75vXqv0NrvvqVvEM0kCIzGcr10eKw3_A/edit?usp=sharing)
-* [Testing Plan](https://docs.google.com/document/d/174fqpZy1sabnvFR9DDHy87vtuxdkLctk0VXuKwcPC7A/edit?usp=sharing)
-
 ## Team Members
 * Jared Jacob
 * Connor Miller
@@ -53,9 +61,3 @@ We will build the app using React Native so that it can be developed for IOS and
 * Melissa Robertson
 * Shaylee Kartchner
 * Michael Bronson
-
-## Status Reports
-* [Status Report 1](https://docs.google.com/spreadsheets/d/1hiSEg67JF365p-iAIMYA1-Kvf6DVMiG0cSeUUAEWjt4/edit?usp=sharing)
-* [Status Report 2](https://docs.google.com/spreadsheets/d/1QraoxCZ3XzFj6624at6YomUhDFeX0d90tYXqv_UThBM/edit?usp=sharing)
-* [Status Report 3](https://docs.google.com/spreadsheets/d/1MeNNzYpzMjSKBaXGyqL22zT99Tj91FjIa8MXdTWaPw8/edit?usp=sharing)
-* [Status Report 4](https://docs.google.com/spreadsheets/d/1JjhPjtyrtP0RNp5gJ4qwXYWdTFzaDVcwTMqRmvPVGUg/edit?usp=sharing)
