@@ -59,9 +59,11 @@ Back End / Database Manager (Tyler Karren)
 * [Status Report 2](https://docs.google.com/spreadsheets/d/1wmQ-wz18lymHLg2El3rj7H2kSDUOiB6W/edit?usp=sharing&ouid=110545460393432404922&rtpof=true&sd=true)
 * [Status Report 3](https://docs.google.com/spreadsheets/d/14HoeynhCfMkVcWqokC64mH5dqgeJr1fm/edit?usp=sharing&ouid=110545460393432404922&rtpof=true&sd=true)
 * [Status Report 4](https://docs.google.com/spreadsheets/d/1qqop0Er-pnFLQQhJg6TWziv6srrtotIj/edit?usp=sharing&ouid=110545460393432404922&rtpof=true&sd=true)
+* [Status Report 5] (https://docs.google.com/spreadsheets/d/1yB77GHtfZ6MkY5me5sqMgyAP95FzRtma/edit?usp=sharing&ouid=110545460393432404922&rtpof=true&sd=true)
 
 ## Deliverables
 * [Org Chart](https://drive.google.com/file/d/1AOLn4YHkFmD8Qku_mDaLbVF6mi66P2v1/view?usp=sharing)
 * [Gantt Chart](https://drive.google.com/file/d/1osXYJGpba_DOfBsdWeQBAuSNs30PHZs6/view?usp=sharing)
 * [PERT Chart](https://docs.google.com/drawings/d/1KaTm4oJCSVA86rRz1Pr_HZE-J7CO7la6n1ajm8Brwiw/edit?usp=sharing)
 * [Architecture Design](https://docs.google.com/document/d/1_QOhCGoTXyXT_WyBTH-ZqYqWaIU8e8JVci4bU9cupmY/edit?usp=sharing)
+* [Test Plan & Specification](https://docs.google.com/document/d/1NQiWpMcfZPUf8utYPddrEHki6JmgBV3cVpMStg9ErQI/edit?usp=sharing)
