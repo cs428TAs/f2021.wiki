@@ -45,3 +45,6 @@ We would have to emulate the GameBoy's CPU, memory (MMU) and graphics (PPU). Aud
 
 ## Architecture and Design
 [Architecture and Design](https://docs.google.com/document/d/1YFPy5xg_Bw_0YG-NbfkmYYaS_goFtRVXO5XRqOCQeDM/edit?usp=sharing)
+
+## Test Plan
+[Test Plan](https://docs.google.com/document/d/1oJQ_vjMh6eS0RmK2rnPGZz4xUbeahxjSCEYVO2PY7p0/edit?usp=sharing)
