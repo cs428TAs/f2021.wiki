@@ -18,6 +18,7 @@ We will build the app using React Native so that it can be developed for IOS and
 * [Status Report 4](https://docs.google.com/spreadsheets/d/1JjhPjtyrtP0RNp5gJ4qwXYWdTFzaDVcwTMqRmvPVGUg/edit?usp=sharing)
 * [Status Report 5](https://docs.google.com/spreadsheets/d/1DZWerBz4wTdlmB3k-ZJC2Iqr14jI0zXV4bN8eNwqTyc/edit?usp=sharing)
 * [Status Report 6](https://docs.google.com/spreadsheets/d/14nyHrY4OpolHX54DLLwe2IGBYI7YoBbtECYWBjvUlwc/edit?usp=sharing)
+* [Status Report 7](https://docs.google.com/spreadsheets/d/1aq2rFpeFaiT1bLsU78fj-73VTnlzmEZgAGZe-MuG8KA/edit?usp=sharing)
 
 ## Deliverables
 * [Org Chart](https://drive.google.com/file/d/1iJcdhKeoBxXBDlvASUXEjtQgGHQj0p0Y/view?usp=sharing)
