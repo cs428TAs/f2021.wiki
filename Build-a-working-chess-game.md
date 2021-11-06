@@ -58,6 +58,9 @@ https://docs.google.com/spreadsheets/d/1if19wV0qDE_2Vme-_NFr5GnDWWuiGjky/edit?us
 ### Week of Oct 30, 2021
 https://docs.google.com/spreadsheets/d/1ymI0RL30MHh7qRPcp4yDNogBjKZm97IC/edit?usp=sharing&ouid=108465564585970908299&rtpof=true&sd=true
 
+### Week of Nov 6, 2021
+https://docs.google.com/spreadsheets/d/1m8ujGaeA3qZkdclMMSGBgu57Q1MbXNnl/edit?usp=sharing&ouid=108465564585970908299&rtpof=true&sd=true
+
 # Project Requirement Documents
 ### Requirements Chart
 https://docs.google.com/document/d/1HrgwZ2vjMXunxS-dl7_ArAOvHbVs_-IBwkIFrQaETIc/edit?usp=sharing
