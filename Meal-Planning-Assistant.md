@@ -81,3 +81,4 @@ The Meal Manager aims to automate the process of meal planning and the allow for
 * [11/5](https://docs.google.com/spreadsheets/d/1gLRo-HLL2n1M8y-YUwtIT0Ui5ROZPFBMKU0Hj7bRNwo/view?usp=sharing)
 * [11/12](https://docs.google.com/spreadsheets/d/1_YOS_ojfIuuYI5QRhBaj10zNEwCkypRm_Ssy4foF-0s/view?usp=sharing)
 * [11/19](https://docs.google.com/spreadsheets/d/17oEQ2q_MKhOJG0oSAcax2snnubk4iNOb_MvMsjoWyj0/view?usp=sharing)
+* [12/3](https://docs.google.com/spreadsheets/d/1UVZZlZPWmQ_bANwlMBn3vlG7Fa4VlxHzdyaw_kmEHh0/view?usp=sharing)
